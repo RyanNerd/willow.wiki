@@ -12,7 +12,18 @@ Linux/Mac
 Windows (untested)
 `willow willow:init`
 
-When you run this command you will be prompted for the **database credentials** to a running MySQL/MariaDB database.
+When you run this command you will be prompted for the **database credentials** to a running MySQL/MariaDB database. These credentials are saved in a secret `.env` file that Willow uses any time it needs to connect to your database.
+
+You don't need to use this command to create this file. Using a text editor you can create a `.env` file.
+There is an `env-example` file in the root of your project you can use as a template if you want to manually create the `.env` file.
+
+## Testing the database connection
+Type this command: `willow db:show-tables`
+
+If your credentials are correct in the `.env` file then you should see a list of tables in your database. If you get an error then manually edit your .env file and make sure the credentials and location of your server are correct.
+
+
+
 
 
 
