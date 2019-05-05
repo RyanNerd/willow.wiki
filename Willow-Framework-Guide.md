@@ -70,7 +70,7 @@ The result should look something like this:
 }
 ```
 
-Next: Initializing your project
+Next: [Initializing your project](https://github.com/RyanNerd/willow/wiki/Initializing-Your-Project)
 
 
 
