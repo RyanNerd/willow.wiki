@@ -24,7 +24,7 @@ If your credentials are correct in the `.env` file then you should see a list of
 
 
 
-
+Next up is [Establishing Models, Controllers, and Actions](https://github.com/RyanNerd/willow/wiki/Establishing-Models,-Controllers,-and-Actions)
 
 
 
