@@ -34,8 +34,8 @@ For example a Willow project has a specific directory structure that looks like 
       ResponseBodyFactory.php
       Valdate.php
    /Models
-      Entity1.php
-      Entity2.php
+      Model1.php
+      Model2.php
 ```
 
 ### 📃 Requirements
