@@ -1,5 +1,5 @@
 # 🕮 Willow Framework Guide
-
+[[images/willow-min.png]]
 ## Is Willow for you❔
 Before we really get started you should decide if Willow is a good framework for your situation.
 Willow works best in this situation:
